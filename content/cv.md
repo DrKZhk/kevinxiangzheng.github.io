@@ -9,20 +9,22 @@ University of Edinburgh, MSc in Marketing, *2022-2023*
 
 City University of Macau, BSc in International Hospitality and Tourism Management, *2018-2022*
 - Graduated with First Honour Class
-## Experience
 
-**Example Role**
-Company/Institution
-*2023 - 2024*
-- Description of key responsibilities and achievements.
-- Utilized skills to solve problems.
+## Experience
 
 ## Skills
 
-- **Programming:** Python, C++, MATLAB, LaTeX
-- **Data Analysis:** Pandas, NumPy, SciPy
-- **Languages:** English (Native), French (Fluent)
+- **Programming:** Python
+- **Data Analysis:** SPSS,MPlus
+- **Languages:** Mandarin (Native), English (Fluent), Cantonese (Limited working proficiency)
 
 ## Awards & Honors
 
-- **First Prize in Example Competition** - Committee of Example (*2024*)
+- **Research Postgraduate Scholarship**, 2024-2027, The Hong Kong Polytechnic University
+- **University of Edinburgh Business School Doctoral Scholarship**, 2024-2028, The University of Edinburgh
+- **Bank of China Scholarship** awarded in 2020/2021 Academic Year (Top 1 out of 99 students), City University of Macau
+- **Fok Ying Tung Foundation Scholarship** awarded in 2019/2020 Academic Year (Top 1 out of 99 students), City University of Macau
+- **Luso International Banking Scholarship** awarded in 2018/2019 Academic Year (Top 1 out of 99 students), City University of Macau
+- **Bank of China Scholarship** awarded in 2020/2021 Academic Year (Top 1 out of 99 students), City University of Macau
+- **Representative of Faculty's Outstanding Graduates**, City University of Macau
+- **China Alumni Ambassador**, University of Edinburgh
