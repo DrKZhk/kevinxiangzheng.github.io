@@ -8,7 +8,7 @@ University of Edinburgh, MSc in Marketing, *2022-2023*
 - Graduated with Distinction
 
 City University of Macau, BSc in International Hospitality and Tourism Management, *2018-2022*
-- Graduated with First Honour Class
+- Graduated with First Honour Class (GPA 3.9/4.0, 1/99)
 
 ## Experience
 
