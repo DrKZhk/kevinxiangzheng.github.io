@@ -1,12 +1,14 @@
 ## Education
 
-**The University of Example**, PhD in Natural Science, *2025 - Present*
-- Research focus: Mathematical Principles of Natural Philosophy
-- Supervisor: Prof. Advisor One and Dr. Advisor Two
+Hong Kong Polytechnic University, PhD in Tourism and Hospitality Management, *2024 - Present*
+- Research focus: Human-AI Collaboration, Consumer Behaviour, Service Management
+- Supervisor: Prof. Neil Hengyun LI
 
-**The University of Example**, BSc in Natural Science, *2021 - 2025*
-- Graduated with First Class Honours
+University of Edinburgh, MSc in Marketing, *2022-2023*
+- Graduated with Distinction
 
+City University of Macau, BSc in International Hospitality and Tourism Management, *2018-2022*
+- Graduated with First Honour Class
 ## Experience
 
 **Example Role**
