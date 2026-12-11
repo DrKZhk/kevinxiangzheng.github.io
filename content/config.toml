@@ -1,29 +1,24 @@
 [site]
-title = "Jiale Liu"
-description = "PhD student at the University of Example."
+title = "Xiang (Kevin) ZHENG"
+description = "PhD student at The Hong Kong Polytechnic University."
 favicon = "/favicon.svg"
-last_updated = "November 18, 2025"
+last_updated = "Dec 11, 2026"
 
 [author]
-name = "Jiale Liu"
+name = "Xiang (Kevin) ZHENG"
 title = "PhD Student"
-institution = "University of Example"
+institution = "The Hong Kong Polytechnic University"
 avatar = "/bio.jpg"
 
 [social]
 # Contact information (leave blank or delete to hide)
 
-email = "john.doe@example.com"
-location = "City, Country"
+email = "kevinbest.zheng@connect.polyu.hk"
+location = "Kowloon, Hong Kong SAR"
 location_url = "https://maps.google.com"
-location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
-]
-google_scholar = "https://scholar.google.com"
+google_scholar = "https://scholar.google.com/citations?user=G5PjFTMAAAAJ&hl=en"
 orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+linkedin = "https://www.linkedin.com/in/kevin-x-zheng-16a4921b9/"
 
 [features]
 # Show a like button on the about page
