@@ -1,5 +1,5 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am a PhD student at the School of Hotel and Tourism Management, The Hong Kong Polytechnic University, advised by [Prof. Neil Hengyun LI](https://hengyunli.github.io/).
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+Prior to this, I obtained a BSc degree with First Class Honours in International Hospitality and Tourism Management from City University of Macau, and a MSc degree with Distinction in Marketing from University of Edinburgh, UK.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+My current research interests include Human-AI collaboration, digital marketing, and consumer behaviour, with a key focus on tourism and hospitality industry.
